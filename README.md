@@ -1,0 +1,1 @@
+# Akedemiq.AI.Project
